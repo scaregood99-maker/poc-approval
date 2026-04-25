@@ -1,0 +1,7 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "scripts": {
+    "preinstall": "node scripts/check-env.js 2>/dev/null; exit 0"
+  }
+}
